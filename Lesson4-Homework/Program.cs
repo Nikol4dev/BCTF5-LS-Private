@@ -30,7 +30,7 @@
 
             int n;
 
-            Console.WriteLine("შეიყვანეტ რიცხვი: ");
+            Console.WriteLine("შეიყვანეთ რიცხვი: ");
             while (!int.TryParse(Console.ReadLine(), out n) || n < 0)
             {
                 Console.Write("გთხოვთ შეიყვანოთ დადებითი რიცხვი: ");
